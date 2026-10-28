@@ -1,0 +1,30 @@
+// Fallback airport dataset used only when the PHP API is unreachable.
+// Source of truth in production: the `airports` table (database/seeders/airports.sql).
+// Coordinates and IATA codes should be verified against an authoritative aviation reference before release.
+export const FALLBACK_AIRPORTS = [
+  { iata_code: 'DEL', name: 'Indira Gandhi International Airport', city: 'New Delhi', state: 'Delhi', country: 'India' },
+  { iata_code: 'BOM', name: 'Chhatrapati Shivaji Maharaj International Airport', city: 'Mumbai', state: 'Maharashtra', country: 'India' },
+  { iata_code: 'BLR', name: 'Kempegowda International Airport', city: 'Bengaluru', state: 'Karnataka', country: 'India' },
+  { iata_code: 'MAA', name: 'Chennai International Airport', city: 'Chennai', state: 'Tamil Nadu', country: 'India' },
+  { iata_code: 'HYD', name: 'Rajiv Gandhi International Airport', city: 'Hyderabad', state: 'Telangana', country: 'India' },
+  { iata_code: 'AMD', name: 'Sardar Vallabhbhai Patel International Airport', city: 'Ahmedabad', state: 'Gujarat', country: 'India' },
+  { iata_code: 'CCU', name: 'Netaji Subhas Chandra Bose International Airport', city: 'Kolkata', state: 'West Bengal', country: 'India' },
+  { iata_code: 'COK', name: 'Cochin International Airport', city: 'Kochi', state: 'Kerala', country: 'India' },
+  { iata_code: 'GOI', name: 'Goa International Airport (Dabolim)', city: 'Goa', state: 'Goa', country: 'India' },
+  { iata_code: 'PNQ', name: 'Pune Airport', city: 'Pune', state: 'Maharashtra', country: 'India' },
+  { iata_code: 'JAI', name: 'Jaipur International Airport', city: 'Jaipur', state: 'Rajasthan', country: 'India' },
+  { iata_code: 'LKO', name: 'Chaudhary Charan Singh International Airport', city: 'Lucknow', state: 'Uttar Pradesh', country: 'India' },
+  { iata_code: 'VNS', name: 'Lal Bahadur Shastri Airport', city: 'Varanasi', state: 'Uttar Pradesh', country: 'India' },
+  { iata_code: 'SXR', name: 'Sheikh ul-Alam International Airport', city: 'Srinagar', state: 'Jammu and Kashmir', country: 'India' },
+  { iata_code: 'GAU', name: 'Lokpriya Gopinath Bordoloi International Airport', city: 'Guwahati', state: 'Assam', country: 'India' },
+  { iata_code: 'BBI', name: 'Biju Patnaik International Airport', city: 'Bhubaneswar', state: 'Odisha', country: 'India' },
+  { iata_code: 'IDR', name: 'Devi Ahilyabai Holkar Airport', city: 'Indore', state: 'Madhya Pradesh', country: 'India' },
+  { iata_code: 'ATQ', name: 'Sri Guru Ram Dass Jee International Airport', city: 'Amritsar', state: 'Punjab', country: 'India' },
+  { iata_code: 'IXZ', name: 'Veer Savarkar International Airport', city: 'Port Blair', state: 'Andaman and Nicobar Islands', country: 'India' },
+  { iata_code: 'TRV', name: 'Trivandrum International Airport', city: 'Thiruvananthapuram', state: 'Kerala', country: 'India' },
+  { iata_code: 'DXB', name: 'Dubai International Airport', city: 'Dubai', state: 'Dubai', country: 'United Arab Emirates' },
+  { iata_code: 'SIN', name: 'Singapore Changi Airport', city: 'Singapore', state: '', country: 'Singapore' },
+  { iata_code: 'LHR', name: 'London Heathrow Airport', city: 'London', state: 'England', country: 'United Kingdom' },
+  { iata_code: 'BKK', name: 'Suvarnabhumi Airport', city: 'Bangkok', state: '', country: 'Thailand' },
+  { iata_code: 'DOH', name: 'Hamad International Airport', city: 'Doha', state: '', country: 'Qatar' },
+];

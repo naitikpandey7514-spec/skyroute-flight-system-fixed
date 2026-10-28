@@ -1,0 +1,11 @@
+Options -Indexes
+RewriteEngine On
+
+# Pass Authorization headers through to PHP (Apache strips them by default)
+RewriteCond %{HTTP:Authorization} .
+RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+
+# Route everything that is not a real file or directory to the front controller
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.php [QSA,L]

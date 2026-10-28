@@ -1,0 +1,16 @@
+{
+  "name": "skyroute/flight-system-backend",
+  "description": "SkyRoute PHP REST API (academic demo flight management system)",
+  "type": "project",
+  "license": "proprietary",
+  "require": {
+    "php": "^8.2",
+    "ext-pdo": "*",
+    "ext-pdo_pgsql": "*",
+    "ext-json": "*"
+  },
+  "autoload": {
+    "psr-4": { "SkyRoute\\": "src/" }
+  },
+  "config": { "sort-packages": true }
+}
