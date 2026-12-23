@@ -7,6 +7,6 @@ RUN apt-get update \
 WORKDIR /app
 COPY backend/ /app/
 COPY database/ /database/
-EXPOSE 8000
+EXPOSE 100000
 # Development-grade server. In production put the API behind Apache or nginx with PHP-FPM and HTTPS.
-CMD ["php", "-S", "0.0.0.0:8000", "-t", "public", "public/index.php"]
+CMD ["sh", "-c", "php -S 0.0.0.0:${PORT:-10000} -t public public/index.php"]
